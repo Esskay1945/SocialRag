@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RAG Video Analyzer
 
 A full-stack RAG chatbot that compares two social media videos (YouTube + Instagram Reel) and lets creators chat with an AI that understands engagement, hooks, transcripts, and metadata — with source citations on every answer.
@@ -132,3 +133,6 @@ cd frontend && npm run dev
 ---
 
 Built with Mistral, LangChain, ChromaDB, and Whisper. No paid APIs except Mistral's free tier.
+=======
+# SocialRag
+>>>>>>> 14cefa6d67df4cf0f832ebd1aafe586bb1134b44
