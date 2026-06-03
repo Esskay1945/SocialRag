@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  backend:
+    build: 
+      context: ./backend
+    ports:
+      - "3001:3001"
+    environment:
+      - MISTRAL_API_KEY=${MISTRAL_API_KEY}
+      - YT_API_KEY=${YT_API_KEY}
+      - CHROMA_URL=http://chromadb:8000
+    depends_on:
+      - chromadb
+    # Mount backend folder for hot-reloading (optional)
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+
+  chromadb:
+    # Official ChromaDB image - runs perfectly out of the box
+    image: chromadb/chroma:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./chroma_data:/chroma/chroma

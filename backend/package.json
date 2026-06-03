@@ -1,0 +1,21 @@
+{
+  "name": "rag-chatbot-backend",
+  "version": "1.0.0",
+  "description": "RAG chatbot backend — LangChain + ChromaDB + Mistral AI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@langchain/community": "^0.3.0",
+    "@langchain/core": "^0.3.0",
+    "@langchain/mistralai": "^0.1.0",
+    "axios": "^1.7.0",
+    "chromadb": "^1.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "langchain": "^0.3.0"
+  }
+}
